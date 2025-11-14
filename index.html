@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardian Angel - Your Personal Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👼 Guardian Angel</h1>
+            <p class="tagline">Your spiritual companion for inner peace</p>
+        </header>
+
+        <main>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon">🙏</div>
+                    <h3>Gratitude</h3>
+                    <p>Count your blessings and feel abundant</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">✨</div>
+                    <h3>Affirmations</h3>
+                    <p>Positive words to uplift your spirit</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">�</div>
+                    <h3>Meditation</h3>
+                    <p>Find peace in guided moments</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">�</div>
+                    <h3>Self-Love</h3>
+                    <p>Nurture your inner light</p>
+                </div>
+            </div>
+
+            <section class="interaction-section">
+                <h2>How are you feeling today?</h2>
+                
+                <div class="mood-check-section">
+                    <h3>Share Your Feelings</h3>
+                    <div class="mood-buttons">
+                        <button onclick="selectMood('😊', 'joyful')" class="mood-btn">😊 Joyful</button>
+                        <button onclick="selectMood('😌', 'peaceful')" class="mood-btn">😌 Peaceful</button>
+                        <button onclick="selectMood('😔', 'sad')" class="mood-btn">😔 Sad</button>
+                        <button onclick="selectMood('😰', 'anxious')" class="mood-btn">😰 Anxious</button>
+                        <button onclick="selectMood('😤', 'angry')" class="mood-btn">😤 Frustrated</button>
+                        <button onclick="selectMood('😴', 'tired')" class="mood-btn">😴 Tired</button>
+                    </div>
+                    <div id="moodResponse" class="mood-response"></div>
+                </div>
+
+                <div class="gratitude-section">
+                    <h3>Gratitude Journal 🙏</h3>
+                    <p class="section-description">What are you grateful for today?</p>
+                    <div class="input-group">
+                        <textarea id="gratitudeText" placeholder="I am grateful for..." rows="2"></textarea>
+                        <button onclick="addGratitude()" class="btn-primary">Add Blessing</button>
+                    </div>
+                    <div id="gratitudeList" class="items-list"></div>
+                </div>
+
+                <div class="affirmation-section">
+                    <h3>Daily Affirmation ✨</h3>
+                    <div id="affirmationBox" class="affirmation-box"></div>
+                    <button onclick="getNewAffirmation()" class="btn-secondary">New Affirmation</button>
+                </div>
+
+                <div class="meditation-section">
+                    <h3>Guided Breathing 🌸</h3>
+                    <p class="section-description">Take a moment to center yourself</p>
+                    <div id="breathingGuide" class="breathing-guide">
+                        <div class="breathing-circle"></div>
+                        <div class="breathing-text">Click below to begin</div>
+                    </div>
+                    <button onclick="startBreathing()" class="btn-primary" id="breathingBtn">Start Breathing Exercise</button>
+                </div>
+
+                <div class="kindness-section">
+                    <h3>Acts of Self-Love 💖</h3>
+                    <p class="section-description">What will you do to nurture yourself today?</p>
+                    <div class="input-group">
+                        <input type="text" id="kindnessText" placeholder="I will be kind to myself by...">
+                        <button onclick="addKindness()" class="btn-primary">Commit</button>
+                    </div>
+                    <div id="kindnessList" class="items-list"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>You are loved. You are worthy. You are enough. ✨</p>
+            <p style="font-size: 0.9em; margin-top: 10px;">Made with ❤️ by Guardian Angel | &copy; 2025</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
